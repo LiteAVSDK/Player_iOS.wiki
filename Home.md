@@ -38,7 +38,8 @@ playerModel.videoURL = @"http://200024424.vod.myqcloud.com/200024424_709ae516bdf
 ![](https://main.qcloudimg.com/raw/128c45edfc77b319475868c21caec2de.png)
 
 ## 多清晰度
-上面的示例代码只有一种清晰度，如果要添加多个清晰度，也非常简单。以直播为例，打开[直播控制台](https://console.qcloud.com/live/livemanage&from=superPlayer)，找到正在直播的流，进入详情。在接收方设置中，找到接收方设置
+上面的示例代码只有一种清晰度，如果要添加多个清晰度，也非常简单。以直播为例，打开[直播控制台](https://console.qcloud.com/live/livemanage&from=superPlayer)，找到需要播放放的直播流，进入详情。
+
 ![](https://main.qcloudimg.com/raw/e3ee4765b25a9ada89dea341b9cb5cfd.png)
 
 这里有不同清晰度、不同格式的播放地址。推荐使用FLV地址播放，代码如下：
@@ -80,8 +81,8 @@ playerModel.appId = 1252463788;
 ## FileId播放
 设置清晰度除了填写url外，更简单的使用方式是采用fileId播放。fileId在一般是在视频上传后，由服务器返回：
 
-1. 客户端视频发布后，服务器会返回[fileId](https://cloud.tencent.com/document/product/584/9367#8..E5.8F.91.E5.B8.83.E7.BB.93.E6.9E.9C)到客户端
-2. 服务端视频上传，在[确认上传](https://cloud.tencent.com/document/product/266/9757)的通知中包含对应的fileId
+1. 客户端视频发布后，服务器会返回[fileId](https://cloud.tencent.com/document/product/584/9367#8..E5.8F.91.E5.B8.83.E7.BB.93.E6.9E.9C&from=superPlayer)到客户端
+2. 服务端视频上传，在[确认上传](https://cloud.tencent.com/document/product/266/9757&from=superPlayer)的通知中包含对应的fileId
 
 如果文件已存在腾讯云，则可以进入 [点播视频管理](https://console.cloud.tencent.com/video/videolist&from=superPlayer) ，找到对应的文件。点开后在右侧视频详情中，可以看到appId和fileId。
 
@@ -97,7 +98,7 @@ playerModel.fileId = @"4564972819219071679";
 视频在上传后，后台会自动转码（所有转码格式请参考[转码模板](https://console.cloud.tencent.com/video/transcodetmpl&from=superPlayer))。转码完成后，播放器会自动显示多个清晰度。
 
 #### 雪碧图&打点信息
-在播放长视频时，雪碧图和打点信息有助于观众找到该兴趣的点。使用腾讯云服务API，能快速对视频处理。文档地址
+在播放长视频时，雪碧图和打点信息有助于观众找到该兴趣的点。使用腾讯云服务API，能快速对视频处理。
 
 [截取雪碧图](https://cloud.tencent.com/document/product/266/8101&from=superPlayer)
 
