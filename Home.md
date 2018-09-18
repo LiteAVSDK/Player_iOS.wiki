@@ -4,7 +4,7 @@ SuperPlayer是腾讯云开源的一款播放器组件，简单几行代码即可
 本播放器完全免费开源，不对播放地址来源做限制，可放心使用。
 
 ## 阅读对象
-本文档部分内容为腾讯云专属能力，使用前请开通腾讯云相关服务，未注册用户可[注册账号](https://cloud.tencent.com/&from=superPlayer)免费试用。
+本文档部分内容为腾讯云专属能力，使用前请开通腾讯云相关服务，未注册用户可[注册账号](https://cloud.tencent.com/login?from=superPlayer)免费试用。
 
 ## 快速集成
 
