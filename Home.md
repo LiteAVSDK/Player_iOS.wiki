@@ -35,7 +35,10 @@ playerModel.videoURL = @"http://200024424.vod.myqcloud.com/200024424_709ae516bdf
 ![](https://main.qcloudimg.com/raw/128c45edfc77b319475868c21caec2de.png)
 
 ## 多清晰度
-上面的示例代码只有一种清晰度，如果要添加多个清晰度，也非常简单。以直播为例，添加超清、高清、标清的代码如下
+上面的示例代码只有一种清晰度，如果要添加多个清晰度，也非常简单。以直播为例，打开[直播控制台](https://console.qcloud.com/live/livemanage&from=superPlayer)，找到正在直播的流，进入详情。在接收方设置中，找到接收方设置
+![](https://main.qcloudimg.com/raw/e3ee4765b25a9ada89dea341b9cb5cfd.png)
+
+这里有不同清晰度、不同格式的播放地址。推荐使用FLV地址播放，代码如下：
 ```
 SuperPlayerUrl *url1 = [SuperPlayerUrl new];
 url1.url = @"http://5815.liveplay.myqcloud.com/live/5815_62fe94d692ab11e791eae435c87f075e.flv";
@@ -63,13 +66,13 @@ playerModel.videoURL = url1.url; // 设置默认播放的清晰度
 ```objc
 playerModel.appId = 1252463788;
 ```
-> appId在 腾讯云控制台 -> [账号信息](https://console.qcloud.com/developer) 中查到。
+> appId在 腾讯云控制台 -> [账号信息](https://console.qcloud.com/developer&from=superPlayer) 中查到。
 
 播放的直播流就能在下面看到进度条。往后拖动即可回到指定位置，单击“返回直播”可观看最新直播流。
 
 ![](https://main.qcloudimg.com/raw/a3a4a18819aed49b919384b782a13957.jpeg)
 
-> 时移功能处于公测申请阶段，如您需要可[提交工单](https://console.qcloud.com/workorder)申请使用。
+> 时移功能处于公测申请阶段，如您需要可[提交工单](https://console.qcloud.com/workorder&from=superPlayer)申请使用。
 
 ## FileId播放
 设置清晰度除了填写url外，更简单的使用方式是采用fileId播放。fileId在一般是在视频上传后，由服务器返回：
@@ -77,7 +80,7 @@ playerModel.appId = 1252463788;
 1. 客户端视频发布后，服务器会返回[fileId](https://cloud.tencent.com/document/product/584/9367#8..E5.8F.91.E5.B8.83.E7.BB.93.E6.9E.9C)到客户端
 2. 服务端视频上传，在[确认上传](https://cloud.tencent.com/document/product/266/9757)的通知中包含对应的fileId
 
-如果文件已存在腾讯云，则可以进入 [点播视频管理](https://console.cloud.tencent.com/video/videolist) ，找到对应的文件。点开后在右侧视频详情中，可以看到appId和fileId。
+如果文件已存在腾讯云，则可以进入 [点播视频管理](https://console.cloud.tencent.com/video/videolist&from=superPlayer) ，找到对应的文件。点开后在右侧视频详情中，可以看到appId和fileId。
 
 ![视频管理](https://mc.qcloudimg.com/static/img/fcad44c3392b229f3a53d5f8b2c52961/image.png)
 
@@ -88,7 +91,26 @@ playerModel.appId = 1252463788;
 playerModel.fileId = @"4564972819219071679";
 [_playerView playWithModel:self.playerModel];
 ```
-通过fileId播放无需设置具体url，更可直接应用[缩略图]()、[视频打点]()和 [无缝切换]()等高级能力。
+视频在上传后，后台会自动转码（所有转码格式请参考[转码模板](https://console.cloud.tencent.com/video/transcodetmpl&from=superPlayer))。转码完成后，播放器会自动显示多个清晰度。
+
+#### 雪碧图&打点信息
+在播放长视频时，雪碧图和打点信息有助于观众找到该兴趣的点。使用腾讯云服务API，能快速对视频处理。文档地址
+
+[截取雪碧图](https://cloud.tencent.com/document/product/266/8101&from=superPlayer)
+
+[增加打点信息](https://cloud.tencent.com/document/product/266/14190&from=superPlayer)
+
+任务执行成功后，播放器的界面会增加新的元素。
+![](https://main.qcloudimg.com/raw/55ebce6d0c703dafa1ac131e1852e025.png)
+
+## 小窗播放
+小窗播是指在App内，悬浮在主window上的播放器。使用小窗播放非常简单，只需要在适当位置调用下面代码即可：
+```objective-c
+SuperPlayerWindowShared.superPlayer = _playerView; // 设置小窗显示的播放器
+SuperPlayerWindowShared.backController = self;  // 设置返回的view controller
+[SuperPlayerWindowShared show]; // 悬浮显示
+```
+![](https://main.qcloudimg.com/raw/e2ee64230af1b9c3a79cad935afa8b6a.jpeg)
 
 ## 更多功能
 完整功能可扫码下载视频云工具包体验，或直接运行工程Demo。
