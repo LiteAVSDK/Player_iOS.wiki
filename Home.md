@@ -34,7 +34,7 @@ playerModel.videoURL = @"http://200024424.vod.myqcloud.com/200024424_709ae516bdf
 运行代码，可以看到视频在手机上播放，并且界面上大部分功能都处于可以状态
 ![](https://main.qcloudimg.com/raw/128c45edfc77b319475868c21caec2de.png)
 
-## 设置多清晰度
+## 多清晰度
 上面的示例代码只有一种清晰度，如果要添加多个清晰度，也非常简单。以直播为例，添加超清、高清、标清的代码如下
 ```
 SuperPlayerUrl *url1 = [SuperPlayerUrl new];
