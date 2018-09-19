@@ -116,6 +116,12 @@ SuperPlayerWindowShared.backController = self;  // 设置返回的view controlle
 ```
 ![](https://main.qcloudimg.com/raw/e2ee64230af1b9c3a79cad935afa8b6a.jpeg)
 
+## 退出播放
+当不需要播放器时，调用resetPlayer清理播放器内部状态，释放内存。
+```objective-c
+[_playerView resetPlayer];
+```
+
 ## 更多功能
 完整功能可扫码下载视频云工具包体验，或直接运行工程Demo。
 
