@@ -11,4 +11,5 @@ MP4使用视频索引（MOOV BOX)，HLS在m3u8文件中描述。
 
 整个seek操作时间和视频GOP大小有关，GOP越大时间越长；索引的粒度越细，读取无用数据越少，速度也越快。
 
-> TXVodPlayer默认支持精确seek，超时时间为5s。关闭精确seek需要设置config.enableAccurateSeek = NO。
+> TXVodPlayer默认支持精确seek，超时时间为5s。
+> 关闭精确seek需要设置config.enableAccurateSeek = NO。关闭后会出现seek回退的情况
