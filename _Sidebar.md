@@ -33,7 +33,7 @@
 * [[重连设置|Home]]
 * [[设置HTTP Headers|Home]]
 * [[seek控制|SeekOptions]]
-* [[自动旋转|Home]]
+* [[自动旋转|mp4Rotate]]
 * [[进度回调间隔|Home]]
 * [[循环播放|Home]]
 * [[自动播放|Home]]
