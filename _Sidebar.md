@@ -15,6 +15,7 @@
 * [[静音|Home]]
 * [[填充模式| 填充模式]]
 * [[画面旋转|Home]]
+* [[设置HTTP Headers|httpHeaders]]
 
 ## 点播播放
 
@@ -31,7 +32,6 @@
 
 * [[边下边播|Home]]
 * [[重连设置|Home]]
-* [[设置HTTP Headers|Home]]
 * [[seek控制|SeekOptions]]
 * [[自动旋转|mp4Rotate]]
 * [[进度回调间隔|Home]]
@@ -42,7 +42,6 @@
 
 * [[延迟控制|Home]]
 * [[重连设置|Home]]
-* [[设置HTTP Headers|Home]]
 
 ## 常见问题
 * [[列表播放|ListPlay]]
