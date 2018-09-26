@@ -32,7 +32,7 @@
 * [[边下边播|Home]]
 * [[重连设置|Home]]
 * [[设置HTTP Headers|Home]]
-* [[seek控制|Home]]
+* [[seek控制|SeekOptions]]
 * [[自动旋转|Home]]
 * [[进度回调间隔|Home]]
 * [[循环播放|Home]]
