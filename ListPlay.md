@@ -30,6 +30,14 @@ self.superPlayer = [[SuperPlayerView alloc] initWithFrame:CGRectZero];
 - (void)tableView:(UITableView *)tableView didEndDisplayingCell:(UITableViewCell *)cell forRowAtIndexPath:(NSIndexPath *)indexPath {
     if (self.superPlayer.fatherView == cell.contentView) {
         self.superPlayer.fatherView = nil;
+    }
+}
+```
+4. 退出时，销毁SuperPlayer
+```
+- (void)didMoveToParentViewController:(nullable UIViewController *)parent
+{
+    if (parent == nil) {
         [self.superPlayer resetPlayer];
     }
 }
