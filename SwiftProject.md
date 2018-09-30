@@ -1,0 +1,1 @@
+目前SuperPlayer依赖的TXLiteAVSDK_Player不支持动态库，请在Podfile中不要打开`use_frameworks!`
