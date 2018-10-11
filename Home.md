@@ -82,10 +82,10 @@ playerModel.appId = 1252463788;
 设置清晰度除了填写url外，更简单的使用方式是采用fileId播放。fileId在一般是在视频上传后，由服务器返回：
 
 1. 在 [腾讯云官网](https://cloud.tencent.com/?from=superPlayer) 注册腾讯云账号，然后开通点播服务。
-1. 客户端视频发布后，服务器会返回fileId到客户端
-2. 服务端视频上传，在[确认上传](https://cloud.tencent.com/document/product/266/9757?&from=superPlayer)的通知中包含对应的fileId
+2. 客户端视频发布后，服务器会返回fileId到客户端
+3. 服务端视频上传，在[确认上传](https://cloud.tencent.com/document/product/266/9757?&from=superPlayer)的通知中包含对应的fileId
 
-如果文件已存在腾讯云，则可以进入 [点播视频管理](https://console.cloud.tencent.com/video/videolist?&from=superPlayer) ，找到对应的文件。点开后在右侧视频详情中，可以看到appId和fileId。
+如果文件已存在腾讯云，则可以进入 [点播视频管理](https://console.cloud.tencent.com/video/videolist?from=superPlayer) ，找到对应的文件。点开后在右侧视频详情中，可以看到appId和fileId。
 
 ![视频管理](https://mc.qcloudimg.com/static/img/fcad44c3392b229f3a53d5f8b2c52961/image.png)
 
@@ -96,7 +96,7 @@ playerModel.appId = 1252463788;
 playerModel.fileId = @"4564972819219071679";
 [_playerView playWithModel:self.playerModel];
 ```
-视频在上传后，后台会自动转码（所有转码格式请参考[转码模板](https://cloud.tencent.com/document/product/266/11701#.E8.BD.AC.E7.A0.81.E6.A8.A1.E6.9D.BF&from=superPlayer))。转码完成后，播放器会自动显示多个清晰度。
+视频在上传后，后台会自动转码（所有转码格式请参考[转码模板](https://cloud.tencent.com/document/product/266/11701#.E8.BD.AC.E7.A0.81.E6.A8.A1.E6.9D.BF?from=superPlayer))。转码完成后，播放器会自动显示多个清晰度。
 
 #### 视频缩略图&打点信息
 在播放长视频时，雪碧图和打点信息有助于观众找到该兴趣的点。使用腾讯云服务API，能快速对视频处理。
