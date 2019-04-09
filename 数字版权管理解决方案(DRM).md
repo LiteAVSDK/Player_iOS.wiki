@@ -24,7 +24,9 @@ model.certificate = fairplay_cer; // FairPlay的certificate，一般是从本地
 
 通过此方式超级播放器内部会自动根据FileId获取您的视频列表，并按照以下顺序去播放您的视频链接: FairPlay加密的HLS -> SampleAES加密的HLS -> 未加密的HLS
 
-## 如何在TXVodPlayer使用腾讯云DRM服务
+## 如何使用TXVodPlayer播放腾讯云DRM加密视频
+`TXVodPlayer`不提供FileId方式播放加密视频，您需要自行获取加密文件url。
+
 ### 播放FairPlay加密视频
 示例代码
 ```
@@ -33,7 +35,7 @@ TXVodPlayConfig *config = [[TXVodPlayConfig alloc] init];
 config.certificate = self.playerModel.certificate;  // FairPlay的certificate，一般是从本地文件读取
 config.playerType = PLAYER_AVPLAYER; // 播放器类型选择AVPLAYER
 player.token = self.playerModel.token;  // 服务端下发的token
-[player play]; // 开始播放
+[player startPlay:@"http://fairplay_drm.m3u8"]; // 开始播放
 ```
 
 ### 播放SimpleAES加密视频
@@ -42,5 +44,5 @@ player.token = self.playerModel.token;  // 服务端下发的token
 TXVodPlayer *player = [[TXVodPlayer alloc] init];
 TXVodPlayConfig *config = [[TXVodPlayConfig alloc] init];
 player.token = self.playerModel.token;  // 服务端下发的token
-[player play]; // 开始播放
+[player startPlay:@"http://simpleaes_drm.m3u8"]; // 开始播放
 ```
