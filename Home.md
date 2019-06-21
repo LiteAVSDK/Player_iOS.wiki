@@ -68,7 +68,9 @@ playerModel.videoURL = url1.url; // 设置默认播放的清晰度
 播放器开启时移非常简单，您只需要在播放前配置好appId
 
 ```objc
-playerModel.appId = 1252463788;
+SuperPlayerVideoId *videoId = [SuperPlayerVideoId new];
+videoId.appId = 1252463788;
+playerModel.videoId = videoId;
 ```
 > appId在 腾讯云控制台 -> [账号信息](https://console.cloud.tencent.com/developer?&from=superPlayer) 中查到。
 
