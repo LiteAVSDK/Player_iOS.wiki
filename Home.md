@@ -92,8 +92,10 @@ playerModel.appId = 1252463788;
 播放fileId的代码如下：
 ```
 SuperPlayerModel *playerModel = [[SuperPlayerModel alloc] init];
-playerModel.appId = 1252463788;
-playerModel.fileId = @"4564972819219071679";
+SuperPlayerVideoId *videoId = [SuperPlayerVideoId new];
+videoId.appId = 1252463788;
+videoId.fileId = self.fileIdArray[[self.tempIndexPath row]];
+model.videoId = videoId;
 [_playerView playWithModel:self.playerModel];
 ```
 视频在上传后，后台会自动转码（所有转码格式请参考[转码模板](https://cloud.tencent.com/document/product/266/11701#.E8.BD.AC.E7.A0.81.E6.A8.A1.E6.9D.BF?from=superPlayer))。转码完成后，播放器会自动显示多个清晰度。
