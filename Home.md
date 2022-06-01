@@ -15,6 +15,9 @@ pod 'SuperPlayer'
 ```
 执行pod install或pod update。
 
+### 手动下载安装
+手动下载最新版本的播放器SDK和Demo，并运行'pod install'
+
 ### 使用播放器
 播放器主类为`SuperPlayerView`，创建后即可播放视频。
 
