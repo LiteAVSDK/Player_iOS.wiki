@@ -129,7 +129,20 @@ SuperPlayerWindowShared.backController = self;  // 设置返回的view controlle
 ```objective-c
 [_playerView resetPlayer];
 ```
+## 画中画支持
+使用iOS画中画能力时，请将SDK升级到10.3及以上版本，画中画能力iOS使用条件为iOS 14.0 & iPad 9.0以上，使用前请调用SDK相关接口进行判断。
+同时，需要开通后台模式。XCode选择对应的Target -> Signing & Capabilities -> Background Modes，勾选“Audio, AirPlay, and Picture in Picture”
+```objective-c
+// 进入画中画
+ if (![TXVodPlayer isSupportPictureInPicture]) {
+    return;
+ }
+ [_vodPlayer enterPictureInPicture];
 
+// 退出画中画
+[_vodPlayer exitPictureInPicture];
+```
+ 
 ## 更多功能
 完整功能可扫码下载视频云工具包体验，或直接运行工程Demo。
 
