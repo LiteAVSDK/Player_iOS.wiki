@@ -9,11 +9,27 @@ SuperPlayer是腾讯云开源的一款播放器组件，简单几行代码即可
 ## 快速集成
 
 ### CocoaPods安装
-请将下面代码加入到您的Podfile中：
+（1）Pod 方式直接集成 SuperPlayer
 ```
 pod 'SuperPlayer'
 ```
-执行pod install或pod update。
+如果您需要依赖 Player 版，可以在 podfile 文件中添加如下依赖：
+```
+pod 'SuperPlayer/Player'
+```
+如果您需要依赖专业版，可以在 podfile 文件中添加如下依赖：
+```
+pod 'SuperPlayer/Professional'
+```
+（2）Pod 方式直接集成 TXLiteAVSDK_Player：
+```
+pod 'TXLiteAVSDK_Player'
+```
+如果您需要指定某一个特定版本，可以在 podfile 文件中添加如下依赖：
+```
+pod 'TXLiteAVSDK_Player', '~> 10.3.11513'
+```
+执行pod install或pod update
 
 ### 手动下载安装
 手动下载[最新版本的播放器SDK和Demo](https://liteav.sdk.qcloud.com/download/latest/TXLiteAVSDK_Player_iOS_latest.zip)，仔细阅读[播放器集成相关配置](https://github.com/LiteAVSDK/Player_iOS/wiki/播放器集成相关配置)
