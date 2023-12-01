@@ -34,6 +34,14 @@ pod 'TXLiteAVSDK_Player', '~> 10.3.11513'
 ### 手动下载安装
 手动下载[最新版本的播放器SDK和Demo](https://liteav.sdk.qcloud.com/download/latest/TXLiteAVSDK_Player_iOS_latest.zip)，仔细阅读[播放器集成相关配置](https://github.com/LiteAVSDK/Player_iOS/wiki/播放器集成相关配置)
 
+### Demo体验
+（1）设置License
+    Demo体验时，需要配置项目使用的License（包含LicenseURL和Key），请按下图的方式进行配置（使用申请的License）
+<img width="1138" alt="企业微信截图_6ed8b778-b865-4403-9639-7db4f9354782" src="https://github.com/LiteAVSDK/Player_iOS/assets/104554146/805cc49a-03d8-466d-8c9e-d47df3562f09">
+
+（2）设置证书及描述文件，如下图所示（设置配套的证书信息）
+<img width="1134" alt="企业微信截图_d352be4d-6498-434c-8981-b13f8958dad6" src="https://github.com/LiteAVSDK/Player_iOS/assets/104554146/c80cf226-6bf2-4ffc-8679-ad1d4df77baf">
+
 ### 使用播放器
 播放器主类为`SuperPlayerView`，创建后即可播放视频。
 
